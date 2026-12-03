@@ -1,0 +1,121 @@
+[
+  {
+    "file": "01-happy-path-acme.pdf",
+    "group": "happy",
+    "title": "Happy path - clean text PDF",
+    "watch_for": "Acme Industrial Fasteners. Itemised table, tax shown separately, PO number printed on the invoice, every number matches the PO.",
+    "order": 1
+  },
+  {
+    "file": "03-scanned-northstar.pdf",
+    "group": "edge",
+    "title": "Edge 1 - scanned image",
+    "watch_for": "NorthStar Logistics. Image only, slightly rotated, noisy. No text layer, so the process must switch to OCR.",
+    "order": 2
+  },
+  {
+    "file": "04-split-po-1-deposit-pinnacle.pdf",
+    "group": "edge",
+    "title": "Edge 2a - split PO: deposit",
+    "watch_for": "Pinnacle Furniture. 50% deposit against a 24,000 PO. Run this first.",
+    "order": 3
+  },
+  {
+    "file": "05-split-po-2-final-pinnacle.pdf",
+    "group": "edge",
+    "title": "Edge 2b - split PO: final balance",
+    "watch_for": "Same PO. Itemised final bill with the deposit credited. Run after 2a.",
+    "order": 4
+  },
+  {
+    "file": "06-split-po-3-extra-pinnacle.pdf",
+    "group": "edge",
+    "title": "Edge 2c - split PO: extra invoice",
+    "watch_for": "Same PO again, after it is fully billed. Run after 2b.",
+    "order": 5
+  },
+  {
+    "file": "07-implied-po-near-match-helix.pdf",
+    "group": "edge",
+    "title": "Edge 3 - implied PO, near-match amount",
+    "watch_for": "Helix. No PO number on the invoice. Freight is not on the PO, so the amount is close but not exact.",
+    "order": 6
+  },
+  {
+    "file": "09-duplicate-new-number-acme.pdf",
+    "group": "edge",
+    "title": "Edge 4 - duplicate with a new number",
+    "watch_for": "Acme re-sends the happy-path invoice under a new invoice number. Run after the happy path.",
+    "order": 7
+  },
+  {
+    "file": "02-bundled-tax-included-brightline.pdf",
+    "group": "extra",
+    "title": "Bundled lump sum, tax included",
+    "watch_for": "Brightline. One bundled line, no subtotal, tax embedded in the total.",
+    "order": 8
+  },
+  {
+    "file": "08-ambiguous-implied-po-greenfield.pdf",
+    "group": "extra",
+    "title": "Ambiguous implied PO",
+    "watch_for": "Greenfield. No PO number, two similar open POs.",
+    "order": 9
+  },
+  {
+    "file": "10-duplicate-same-number-acme.pdf",
+    "group": "extra",
+    "title": "Duplicate - same number, new file",
+    "watch_for": "Same invoice number as the happy path, different file. Run after the happy path.",
+    "order": 10
+  },
+  {
+    "file": "11-missing-number-and-date-greenfield.pdf",
+    "group": "extra",
+    "title": "Missing invoice number and date",
+    "watch_for": "Greenfield. Two critical fields are not on the document.",
+    "order": 11
+  },
+  {
+    "file": "12-blocked-vendor-quickfix.pdf",
+    "group": "extra",
+    "title": "Blocked vendor",
+    "watch_for": "Quickfix is on the blocked list.",
+    "order": 12
+  },
+  {
+    "file": "13-unknown-vendor-zenith.pdf",
+    "group": "extra",
+    "title": "Vendor not on approved list",
+    "watch_for": "Zenith Trading is not in the vendor master.",
+    "order": 13
+  },
+  {
+    "file": "14-price-over-tolerance-helix.pdf",
+    "group": "extra",
+    "title": "Price increase over tolerance",
+    "watch_for": "Helix bills 324.50 per monitor, the PO says 299.00.",
+    "order": 14
+  },
+  {
+    "file": "15-arithmetic-mismatch-vertex.pdf",
+    "group": "extra",
+    "title": "Arithmetic mismatch",
+    "watch_for": "Vertex. The printed total does not equal subtotal plus tax.",
+    "order": 15
+  },
+  {
+    "file": "16-unreadable-file.pdf",
+    "group": "extra",
+    "title": "Unreadable / corrupt file",
+    "watch_for": "A truncated PDF that cannot be opened.",
+    "order": 16
+  },
+  {
+    "file": "17-not-an-invoice-letter.pdf",
+    "group": "extra",
+    "title": "Not an invoice",
+    "watch_for": "A price-list letter, not an invoice.",
+    "order": 17
+  }
+]
