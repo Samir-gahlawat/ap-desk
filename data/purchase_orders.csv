@@ -1,0 +1,13 @@
+po_number,vendor_id,description,currency,tax_rate,issue_date,status
+PO-2026-0299,V001,Stainless steel fasteners - Q2 stock (fully delivered),USD,8.25,2026-04-08,closed
+PO-2026-0381,V001,Stainless steel fasteners - Q4 stock,USD,8.25,2026-10-06,open
+PO-2026-0412,V002,Professional services - ERP integration Phase 2,USD,10.00,2026-09-22,open
+PO-2026-0455,V003,Freight services - November lane contract,USD,0.00,2026-11-02,open
+PO-2026-0470,V004,Executive standing desks for new office floor,USD,8.25,2026-10-14,open
+PO-2026-0488,V005,Laptop refresh Q4 - 12 units with accessories,USD,8.25,2026-10-20,open
+PO-2026-0489,V005,Monitors 27 inch for design team,USD,8.25,2026-10-27,open
+PO-2026-0501,V006,Corrugated shipping boxes small 350x250x200mm,USD,8.25,2026-10-30,open
+PO-2026-0502,V006,Corrugated shipping boxes medium 400x300x250mm,USD,8.25,2026-10-30,open
+PO-2026-0503,V006,Stretch film and packing tape,USD,8.25,2026-11-05,open
+PO-2026-0520,V007,HVAC preventive maintenance Q4,USD,8.25,2026-11-01,open
+PO-2026-0530,V008,Annual platform subscription renewal 2027,USD,0.00,2026-11-03,open

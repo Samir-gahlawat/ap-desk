@@ -1,0 +1,9 @@
+vendor_id,name,aliases,tax_id,email_domain,status,status_note,payment_terms_days
+V001,Acme Industrial Fasteners Ltd,Acme Fasteners|Acme Industrial Fasteners,47-2918365,acmefasteners.com,approved,,30
+V002,Brightline Consulting LLP,Brightline Consulting,82-1740256,brightline-consulting.com,approved,,45
+V003,NorthStar Logistics Inc.,North Star Logistics|NorthStar Logistics,36-5521904,northstarlogistics.com,approved,,30
+V004,Pinnacle Office Furniture Co.,Pinnacle Furniture|Pinnacle Office Furniture,91-3382710,pinnaclefurniture.com,approved,,30
+V005,Helix Computer Systems,Helix Computers|Helix CS,55-0917324,helixcs.com,approved,,30
+V006,Greenfield Packaging Supplies,Greenfield Packaging,27-6608143,greenfieldpack.com,approved,,30
+V007,Quickfix Maintenance Services,Quickfix Maintenance,63-1129087,quickfixmaint.com,blocked,Blocked 2026-09-18: bank account verification failed,30
+V008,Vertex Cloud Services,Vertex Cloud,71-4402981,vertexcloud.io,approved,,30
