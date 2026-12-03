@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Desk - invoice to decision</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23257de0%27/%3E%3Cpath d=%27M9 17l5 5 9-12%27 stroke=%27white%27 stroke-width=%273.5%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E"></head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="AP Desk home">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">AP Desk</span>
+    <span class="brand-sub">invoice to decision</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-nav="process">Process</a>
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/data" data-nav="data">Data and rules</a>
+  </nav>
+  <div class="top-tools">
+    <label class="pace" title="Hold each stage for a moment so people can watch. It never changes a result.">
+      <input type="checkbox" id="pace"> <span>Slow motion</span>
+    </label>
+    <span class="badge" id="badge-ocr" title="Scanned invoices are read with Tesseract OCR"></span>
+    <span class="badge" id="badge-ai" title="Optional AI assist fills only missing fields"></span>
+    <button class="btn ghost small" id="reset" type="button">Reset demo data</button>
+  </div>
+</header>
+<main id="view" tabindex="-1" aria-live="polite"></main>
+<div id="tip" role="tooltip" hidden></div>
+<noscript><p style="padding:2rem">AP Desk needs JavaScript to show the live run view.</p></noscript>
+<script src="/app.js"></script>
+</body>
+</html>
