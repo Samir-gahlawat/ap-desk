@@ -1,0 +1,11 @@
+# Render blueprint: New + > Blueprint, point it at the repository, press Apply.
+services:
+  - type: web
+    name: ap-desk
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: AP_ALLOW_RESET
+        value: "1"
+      # Optional: set ANTHROPIC_API_KEY in the dashboard to switch on AI assist.
